@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5efff">
+<title>Deadline Buddy | Your little productivity space</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800;900&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app" data-view="overview">
+  <aside class="sidebar">
+    <a class="brand" href="#overview" aria-label="Deadline Buddy home">
+      <span class="brand-mark">✓</span><span class="brand-name">Deadline<br>Buddy</span>
+    </a>
+    <p class="nav-label">WORKSPACE</p>
+    <nav aria-label="Main navigation">
+      <button data-v="overview" class="on"><span class="nav-icon">⌂</span><span>Overview</span></button>
+      <button data-v="tasks"><span class="nav-icon">▤</span><span>My Tasks</span></button>
+      <button data-v="completed"><span class="nav-icon">☑</span><span>Completed</span></button>
+      <button data-v="settings"><span class="nav-icon">⚙</span><span>Settings</span></button>
+    </nav>
+    <div class="sidebar-note"><span class="note-sparkle">✦</span><p>You got this!</p><span class="note-heart">♡</span><div class="book-stack"><i></i><i></i><i></i></div></div>
+    <div class="sidebar-foot">MADE FOR LITTLE WINS <span>✦</span></div>
+  </aside>
+
+  <main class="main-content">
+    <header class="topbar">
+      <div><p class="eyebrow" id="today-label">YOUR PRODUCTIVITY SPACE</p><h1 id="hello">Good afternoon!</h1><p class="subtitle">A little progress goes a long way. <span>♥</span></p></div>
+      <div class="top-actions"><span class="date-chip" id="today-date">✧ TODAY</span><div class="avatar" aria-label="Your profile">B</div></div>
+    </header>
+
+    <section id="stats" class="stats-grid over" aria-label="Task statistics"></section>
+
+    <form id="f" class="add-card over">
+      <div class="section-heading"><div class="heading-icon">＋</div><div><h2>Add a task</h2><p>Make space for what matters.</p></div></div>
+      <div class="form-fields">
+        <label class="sr-only" for="name">Task name</label><input id="name" placeholder="e.g. Study for the exam" aria-label="Task" required maxlength="120">
+        <label class="date-input" for="date"><span>▦</span><input id="date" type="date" aria-label="Due date" required></label>
+        <button class="main" type="submit"><span>＋</span> Add task</button>
+      </div>
+    </form>
+
+    <section id="first" class="priority-card over" aria-live="polite"></section>
+
+    <section id="mine" class="tasks-card">
+      <div class="bar"><div><p class="eyebrow">STAY ON TRACK</p><h2 id="heading">My Tasks</h2></div><label class="sort-wrap"><span>Sort:</span><select id="sort" aria-label="Sort tasks"><option value="date">Due date</option><option value="name">Name</option></select></label></div>
+      <ul id="list"></ul>
+    </section>
+
+    <section id="settings" class="tasks-card settings-card">
+      <div class="section-heading"><div class="heading-icon">⚙</div><div><h2>Settings</h2><p>Your tasks are saved in this browser only.</p></div></div>
+      <div class="setting-row"><div><strong>Manage completed tasks</strong><p>Remove tasks you've already finished.</p></div><button id="clear" class="danger-soft">Delete completed tasks</button></div>
+    </section>
+    <footer class="mobile-footer">One task at a time. You're doing great. <span>♥</span></footer>
+  </main>
+
+  <aside class="right-rail over">
+    <section class="progress-card"><div class="rail-heading"><span class="rail-icon">▥</span><h2>Weekly progress</h2></div><div id="ring"><b id="pct">0%</b></div><p id="count">0 of 0 tasks completed</p><small>Every little step counts <span>♥</span></small></section>
+    <section class="quote-card"><span class="quote-mark">“</span><p>Small steps<br>make big changes.</p><span class="quote-heart">♥</span><div class="leaf leaf-one">✧</div><div class="leaf leaf-two">✦</div></section>
+    <div class="rail-tip"><span>✦ A gentle reminder</span><p>You don't have to do everything today. Just start somewhere.</p></div>
+  </aside>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
